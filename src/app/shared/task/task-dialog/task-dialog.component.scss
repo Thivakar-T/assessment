@@ -1,0 +1,88 @@
+.form-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.half-width {
+  width: 48%;
+}
+
+.create-btn {
+  background-color: #ce6484;
+  color: white;
+  padding:  8px 0;
+  border: 2px solid #ce6484;
+  box-shadow: 0 2px 6px rgba(206, 100, 132, 0.5);
+  border-radius: 4px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}
+.dialog-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.icon-group {
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.icon {
+  font-size: 20px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.icon.edit-icon {
+  color: #1976d2;
+}
+
+.icon.delete-icon {
+  color: #f44336;
+}
+
+.icon.close-icon {
+  color: #757575;
+}
+.task-details-container {
+  padding: 16px;
+}
+
+.detail-row {
+  margin-bottom: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.view-only-input .form-control {
+  border: none;
+  background-color: transparent;
+  box-shadow: none;
+  pointer-events: none;
+}
+
+.view-only-input label {
+  color: rgba(0, 0, 0, 0.6);
+  font-weight: 500;
+}
+.full-width-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.full-width-btn {
+  width: 100%;
+}

@@ -1,0 +1,27 @@
+<div class="login-page">
+  <div class="left-section">
+    <div class="form-container">
+      <h2 class="form-title">Log in</h2>
+      <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Email</mat-label>
+          <input matInput formControlName="email" type="email" required />
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Password</mat-label>
+          <input matInput formControlName="password" type="password" required />
+        </mat-form-field>
+
+        <button mat-raised-button  class="full-width custom-login-button">Login</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="right-section">
+    <div class="info-container">
+      <!-- <h2>Welcome Back!</h2> -->
+      <p>“Organize your work and find the way,Turn your ideas into action today.With every plan, you’re bound to rise,Watch your success reach new skies ”</p>
+    </div>
+  </div>
+</div>
